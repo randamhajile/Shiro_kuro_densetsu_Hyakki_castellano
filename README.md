@@ -50,7 +50,7 @@ El resultado debe ser este:
 
 ## Qué hay en el repositorio
 
-- `releases/LLO_Hyakki_ES_v1.0.ips`: el parche.
+- `releases/SKD_Hyakki_ES_v1.0.ips`: el parche.
 - `docs/`: solución, notas técnicas y otros datos.
 
 **No se incluyen ni el disquete original ni el traducido.**
