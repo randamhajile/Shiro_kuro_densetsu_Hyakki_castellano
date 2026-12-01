@@ -17,7 +17,7 @@ Afortunadamente, en 1991 salió a la venta una recopilación de los tres juegos 
 | Título original | 白と黒の伝説総集編, «Shiro to kuro no densetsu: Sōshū hen» |
 | Tipo | Juego en disco, edición recopilatoria («sōshū hen» = edición recopilatoria) |
 | Desarrollo | Soft Studio Wing |
-| Edición | APROS Selon |
+| Edición y distribución | APROS Selon |
 | Fecha | 1991 |
 | Soporte | 3 disquetes de 3,5" de doble densidad |
 | Requisitos | MSX2, 64 KB de RAM, 128 KB de VRAM |
