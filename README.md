@@ -5,8 +5,8 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 ## Portadas
 | | |
 |---|---|
-| ![Pantalla de título](capturas/cf_raw20190930-0008.webp) | ![Portada de la edición recopilatoria](capturas/shiro_soshu.png) |
-| Portada del juego en la edición en cinta de cassete | Portada de la edición recopilatoria |
+| ![Pantalla de título](capturas/cf_raw20190930-0008.webp) | ![Portada de la edición recopilatoria en formato disquete](capturas/shiro_soshu.png) |
+| Portada del juego en la edición en cinta de cassete | Portada de la edición recopilatoria en formato disquete |
 
 ## Capturas
 | | |
