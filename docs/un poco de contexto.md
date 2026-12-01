@@ -14,7 +14,7 @@ Afortunadamente, en 1991 salió a la venta una recopilación de los tres juegos 
 ## Datos de la edición recopilatoria:
 | | |
 |---|---|
-| Título original | 白と黒の伝説総集編, «Shiro to kuro no deŋsetsu: Sōshū hen» |
+| Título original | 白と黒の伝説総集編, «Shiro to kuro no densetsu: Sōshū hen» |
 | Tipo | Juego en disco, edición recopilatoria («sōshū hen» = edición recopilatoria) |
 | Desarrollo | Soft Studio Wing |
 | Edición | APROS |
