@@ -1,3 +1,4 @@
+## A tener en cuenta
 Soy consciente de que la traducción literal de "Shiro to kuro no densetsu" es “La leyenda del blanco y el negro”; de hecho, este juego es más conocido en el mundo occidental como “Legend of White and Black”. No obstante, tras investigar un poco, descubrí que en japonés es habitual usar los términos “blanco” y “negro” para hacer referencia, de forma poética, a “luz” y “oscuridad”. De hecho, tras acabar el juego, veo que tiene mucho más sentido “La leyenda de la luz y la oscuridad” que “La leyenda del blanco y el negro”.
 
 Recordad que este juego es para MSX1, pero esta versión traducida solo funciona en MSX2, MSX2+ y Turbo-R.
