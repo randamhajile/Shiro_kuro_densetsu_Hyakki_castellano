@@ -10,6 +10,22 @@ Hubo planes para hacer una cuarta y última entrega, *Shiro to kuro no densetsu:
 Ahora bien, si hablamos del juego que nos ocupa ahora, *Shiro to kuro no densetsu: Hyakki hen*, nos encontramos con que salió a la venta en formato cinta de casete; en concreto consistía en tres cintas, dos con el juego y una con la banda sonora del juego que recibió el nombre de "siphonic sound tape" (sic). Por tanto, la idea era jugar con la cinta de la banda sonora reproduciéndose aparte en cualquier aparato de música que tuviera el usuario en casa. El juego teóricamente daba instrucciones de cuándo era el momento de reproducir la cinta de música y qué tema había que reproducir. Y digo “teóricamente” porque la versión en cinta del juego actualmente es *lost media* y no hay forma de encontrarla.
 
 Afortunadamente, en 1991 salió a la venta una recopilación de los tres juegos en formato disquete con el título *Shiro to kuro no deŋsetsu: Sōshū hen* y editada por la empresa Selon. Pero eso sí, en este caso ya no funciona en MSX, sino que se necesita un MSX2 como mínimo. Y, si el juego en la versión de cinta daba instrucciones de cuándo usar la música, en el caso del juego en disquete no es así. Por tanto, en la guía que incluyo iré indicando en cada momento qué pista de música hay que usar. La banda sonora es sencilla de encontrar buscando un poco por Internet, solo tenéis que ponerla en vuestro reproductor favorito y poner la pista correspondiente cuando toque.
+
+## Datos de la edición recopilatoria:
+| | |
+|---|---|
+| Título original | 白と黒の伝説総集編, «Shiro to kuro no deŋsetsu: Sōshū hen» |
+| Tipo | Juego en disco, edición recopilatoria («sōshū hen» = edición recopilatoria) |
+| Desarrollo | Soft Studio Wing |
+| Edición | APROS |
+| Fecha | 1991 |
+| Soporte | 3 disquetes de 3,5" de doble densidad |
+| Requisitos | MSX2, 64 KB de RAM, 128 KB de VRAM |
+| Sonido | PSG |
+| Control | Teclado, un jugador |
+| Idioma | Japonés |
+| Código de producto | SX-021 (precio de venta indicado: 3.600 yenes) |
+
 ## Fuentes
 - [Legend of White and Black - Hyakki edition – Generation MSX](https://generation-msx.nl/software/soft-studio-wing/legend-of-white-and-black-hyakki-edition/512)
 - [Legend of White and Black compilation – Generation MSX](https://generation-msx.nl/software/soft-studio-wing/legend-of-white-and-black-compilation/1646)
