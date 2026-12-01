@@ -29,4 +29,5 @@ Afortunadamente, en 1991 salió a la venta una recopilación de los tres juegos 
 ## Fuentes
 - [Legend of White and Black - Hyakki edition – Generation MSX](https://generation-msx.nl/software/soft-studio-wing/legend-of-white-and-black-hyakki-edition/512)
 - [Legend of White and Black compilation – Generation MSX](https://generation-msx.nl/software/soft-studio-wing/legend-of-white-and-black-compilation/1646)
+- [Shiro to Kuro no Densetsu Soshu Hen – Game Preservation Society](https://www.gamepres.org/en/catalog/?id=8811004882002&cat=1&tab=basic)
 - [*Independent Masters of 80s Japanese Horror Games: A Soft Studio WING retrospective* – YouTube](https://www.youtube.com/watch?v=hVmbnqsryLw&t=760s)
