@@ -1,12 +1,14 @@
 # *La Leyenda de la luz y la oscuridad - Hyakki* en castellano (MSX)
 Traducción completa al castellano del juego *Shiro to kuro no densetsu: Hyakki hen* (Soft Wing, 1985) de MSX en su versión de disquete.
 El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo. Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F500 (MSX2 japonés).
-## Capturas
+
+## Portadas
 | | |
 |---|---|
 | ![Pantalla de título](capturas/cf_raw20190930-0008.webp) | ![Portada de la edición recopilatoria](capturas/shiro_soshu.png) |
 | Portada del juego en la edición en cinta de cassete | Portada de la edición recopilatoria |
 
+## Capturas
 | | |
 |---|---|
 | ![Pantalla de título](capturas/captura_1.png) | ![Primera aparición de Hyakki](capturas/captura_2.png) |
