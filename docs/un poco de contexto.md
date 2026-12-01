@@ -1,3 +1,4 @@
+# Un poco de historia
 *Shiro to kuro no densetsu* consiste en una trilogía de juegos desarrollados para MSX por Soft Studio Wing, un equipo de programadores que ya tenía experiencia creando juegos para MSX como *Zanbe House* o *Moriko Kyouhaku Jiken*. Dicha trilogía consiste en los siguientes títulos:
 
 - *Shiro to kuro no densetsu: Hyakki hen* (1985)
