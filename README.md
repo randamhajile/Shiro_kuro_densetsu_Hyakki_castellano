@@ -2,10 +2,10 @@
 Traducción completa al castellano del juego *Shiro to kuro no densetsu: Hyakki hen* (Soft Wing, 1985) de MSX en su versión de disquete.
 El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo. Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F500 (MSX2 japonés) y la extensión fmpac.
 ## Capturas
-| | 
-|---|
-| ![Pantalla de título](capturas/cf_raw20190930-0008.webp) |
-| Portada del juego en la edición en cinta de cassete|
+| | |
+|---|---|
+| ![Pantalla de título](capturas/cf_raw20190930-0008.webp) | ![Primera aparición de Hyakki](capturas/captura_2.png) |
+| Portada del juego en la edición en cinta de cassete | Portada de la edición recopilatoria |
 
 | | |
 |---|---|
