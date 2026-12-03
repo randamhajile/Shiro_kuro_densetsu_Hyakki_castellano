@@ -1,6 +1,6 @@
 # Introducción a la historia
 
-Los dioses, decididos a destruir la Tierra, han enviado a «Hyakki» —una deidad con gran poder en el inframundo— al planeta, donde ha adoptado la forma de un alma que habita en un individuo mentalmente inestable.
+Los dioses, decididos a destruir la Tierra, han enviado a Hyakki —una deidad con gran poder en el inframundo— al planeta, donde ha adoptado la forma de un alma que habita en un individuo mentalmente inestable.
 
 En respuesta, los dioses que han jurado proteger el reino humano han decretado que deben despertarse las almas de sus propios aliados, que actualmente viven entre los humanos.
 
