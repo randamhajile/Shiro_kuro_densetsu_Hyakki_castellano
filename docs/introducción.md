@@ -4,7 +4,7 @@ Los dioses, decididos a destruir la Tierra, han enviado a Hyakki —una deidad c
 
 En respuesta, los dioses que han jurado proteger el reino humano han decretado que deben despertarse las almas de sus propios aliados, que actualmente viven entre los humanos.
 
-Su líder, el «Caballero de Cristal», yace inactivo en el cuerpo de un periodista llamado Shiratori.
+Su líder, el Caballero de Cristal, yace inactivo en el cuerpo de un periodista llamado Shiratori.
 
 Al darse cuenta de que un incendio en un hospital psiquiátrico era en realidad una ilusión conjurada por Hyakki, los dioses protectores envían a Shiratori al lugar de los hechos, con la esperanza de que un enfrentamiento con Hyakki desencadene el despertar de su verdadera alma.
 
