@@ -16,7 +16,7 @@ El *Hikari* es arrastrado a la propia dimensión de Hyakki; allí, tras rescatar
 
 ## Créditos y Atribución
 
-* **Manual original:** *Shiro to kuro no densetsu: Hyakki hen* (MSX, 1985). Desarrollado y publicado por [Soft Studio WING].
+* **Manual original:** *Shiro to kuro no densetsu: Hyakki hen* (MSX, 1985). Desarrollado y publicado por Soft Studio WING.
 * **Traducción al español:** Realizada por [@randamhajile](https://github.com) (Versión 1.0 - Diciembre 2026).
 * **Fuente utilizada:** Manual del juego
 
