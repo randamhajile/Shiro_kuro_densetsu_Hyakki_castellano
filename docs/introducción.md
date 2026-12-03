@@ -10,7 +10,7 @@ Al darse cuenta de que un incendio en un hospital psiquiátrico era en realidad 
 
 A bordo del tren bala *Hikari*, Shiratori se encuentra con sus compañeros —Sagihime, el director Meguro, Kazama, Murakami y otros— y se prepara para enfrentarse a Hyakki.
 
-El *Hikari* es arrastrado a la propia dimensión de Hyakki; allí, tras rescatar a una mujer celestial, Shiratori y sus compañeros obtienen la «Espada de la Destrucción» (Dokkoken).
+El *Hikari* es arrastrado a la propia dimensión de Hyakki; allí, tras rescatar a una mujer celestial, Shiratori y sus compañeros obtendrán la espada destructora Dokko.
 
 ¡Ha llegado el momento de luchar contra Hyakki! ¿Podrás llevar a Shiratori y a sus aliados a la victoria?
 
