@@ -8,7 +8,7 @@ Su líder, el Caballero de Cristal, yace inactivo en el cuerpo de un periodista 
 
 Al darse cuenta de que un incendio en un hospital psiquiátrico era en realidad una ilusión conjurada por Hyakki, los dioses protectores envían a Shiratori al lugar de los hechos, con la esperanza de que un enfrentamiento con Hyakki desencadene el despertar de su verdadera alma.
 
-A bordo del tren bala *Hikari*, Shiratori se encuentra con sus compañeros —Sagihime, el director Meguro, Kazama, Murakami y otros— y se prepara para enfrentarse a Hyakki.
+A bordo del tren bala *Hikari*, Shiratori se encuentra con sus compañeros —Sagihime, el director Meguro, Kazama y Murakami— y se prepara para enfrentarse a Hyakki.
 
 El *Hikari* es arrastrado a la propia dimensión de Hyakki; allí, tras rescatar a una mujer celestial, Shiratori y sus compañeros obtendrán la espada destructora Dokko.
 
