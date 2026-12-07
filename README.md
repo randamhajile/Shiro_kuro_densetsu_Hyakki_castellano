@@ -60,7 +60,7 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 
 ## Créditos
 
-* **Juego original:** 白と黒の伝説［百鬼編］ (Shiro to kuro no densetsu: Hyakki hen), Soft Studio Wing, 1985.
+* **Juego original:** 白と黒の伝説 ～百鬼編～ (Shiro to kuro no densetsu: Hyakki), Soft Studio Wing, 1985.
 * **Traducción inicial y corrección de bugs:** Claude.
 * **Traducción final, revisión y edición:** randamhajile.
 * **Imágenes de carátula:** Escaneos obtenidos con fines informativos y de preservación cultural a través de [Game Preservation Society (gamepres.org)](https://gamepres.org).
