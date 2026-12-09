@@ -6,23 +6,30 @@ Lanzado en 1985 para MSX, *Shiro to Kuro no Densetsu: Hyakki-hen* es un título 
 
 La música en sí misma es notablemente densa, lo que da fe del esfuerzo dedicado a garantizar que se escuchara. La banda sonora, que supuso el debut del dúo formado por Haruhiko Souno y Masaharu Takeda, emplea técnicas minimalistas para lograr una gran profundidad sonora. En el contexto de la música de videojuegos de la época, se trataba de una obra excepcionalmente distintiva y vanguardista. Hoy en día, ahora que los paisajes sonoros abstractos de los videojuegos han ganado cierta aceptación entre el gran público, este es un título que merece la pena volver a descubrir.
 
-Esta edición incluye no solo la versión original en casete, sino también cuatro remezclas publicadas posteriormente; esperamos que disfrutes de ambas.
 
 Tracklist:
 | | |
 |---|---|
-| Título original | ピーチアップ総集編II（笑）, «Peach Up Sōshū hen II (Warai)[^1]» |
-| Tipo | Revista en disco, edición recopilatoria («sōshū hen» = edición recopilatoria) |
-| Desarrollo | Momonoki House |
-| Edición y distribución | Kabushiki Kaisha Compile |
-| Fecha | Noviembre de 1991 |
-| Soporte | 4 disquetes de 3,5" de doble densidad |
-| Requisitos | MSX2, 64 KB de RAM, 128 KB de VRAM |
-| Sonido | PSG y MSX-Music |
-| Control | Teclado y joystick, un jugador |
-| Idioma | Japonés |
-| Código de producto | PU-9102 (precio de venta indicado: 7.800 yenes) |
-| Créditos de la ficha | Gráficos del título: Donkey; ilustración de la caja: Nanno Koto; diseño de personajes: Mon-mon y Nanno Koto |
+| Pista | Título original japonés | Título traducido |
+| 1 | 白と黒の伝説 |
+| 2 | 謎の火災 |
+| 3 | 探索(病院) |
+| 4 | 探索(公園) |
+| 5 | 遭遇パート1 |
+| 6 | 新幹線 |
+| 7 | 赤い空間 |
+| 8 | 洞窟 |
+| 9 | 天界パート1 |
+| 10 | 遭遇パート2 |
+| 11 | 幻想戦線 |
+| 12 | 天界パート2 |
+| 13 | 宿命の戦いパート１ |
+| 14 | 帰還 |
+| 15 | 暴動 |
+| 16 | 百時寺 |
+| 17 | 宿命の戦いパート2 |
+| 18 | 聖戦 |
+| 19 | 光の戦士 |
 
 ## Fuentes
 - [白と黒の伝説 百鬼編 オリジナル・サウンドトラックス – Project EGG](https://www.amusement-center.com/project/egg/music/?product_id=5354)
