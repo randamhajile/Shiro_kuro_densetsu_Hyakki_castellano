@@ -12,11 +12,11 @@ Tracklist:
 |---|---|---|
 | Pista | Título original japonés | Título traducido |
 | 1 | 白と黒の伝説 | La leyenda de la luz y la oscuridad |
-| 2 | 謎の火災 |
-| 3 | 探索(病院) |
-| 4 | 探索(公園) |
-| 5 | 遭遇パート1 |
-| 6 | 新幹線 |
+| 2 | 謎の火災 | Fuego misterioso |
+| 3 | 探索(病院) | Exploración (Hospital) |
+| 4 | 探索(公園) | Exploración (Parque) |
+| 5 | 遭遇パート1 | Encuentro (Parte I) |
+| 6 | 新幹線 | Shinkansen (tren bala) |
 | 7 | 赤い空間 |
 | 8 | 洞窟 |
 | 9 | 天界パート1 |
