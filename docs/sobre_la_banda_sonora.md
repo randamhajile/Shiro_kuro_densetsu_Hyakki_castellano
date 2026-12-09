@@ -8,7 +8,6 @@ La música en sí misma es notablemente densa, lo que da fe del esfuerzo dedicad
 
 
 Tracklist:
-| | | |
 |---|---|---|
 | Pista | Título original japonés | Título traducido |
 | 1 | 白と黒の伝説 | La leyenda de la luz y la oscuridad |
