@@ -15,12 +15,12 @@ Tracklist:
 | 2 | 謎の火災 | Fuego misterioso |
 | 3 | 探索(病院) | Exploración (Hospital) |
 | 4 | 探索(公園) | Exploración (Parque) |
-| 5 | 遭遇パート1 | Encuentro (Parte I) |
+| 5 | 遭遇パート1 | Encuentro - Parte 1 |
 | 6 | 新幹線 | Shinkansen (tren bala) |
-| 7 | 赤い空間 |
-| 8 | 洞窟 |
-| 9 | 天界パート1 |
-| 10 | 遭遇パート2 |
+| 7 | 赤い空間 | Espacio rojo |
+| 8 | 洞窟 | Cueva |
+| 9 | 天界パート1 | Cielo I |
+| 10 | 遭遇パート2 | Encuentro - Parte 2 |
 | 11 | 幻想戦線 |
 | 12 | 天界パート2 |
 | 13 | 宿命の戦いパート１ |
