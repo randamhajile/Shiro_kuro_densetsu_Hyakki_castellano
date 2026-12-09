@@ -19,17 +19,17 @@ Tracklist:
 | 6 | 新幹線 | Shinkansen (tren bala) |
 | 7 | 赤い空間 | Espacio rojo |
 | 8 | 洞窟 | Cueva |
-| 9 | 天界パート1 | Cielo I |
+| 9 | 天界パート1 | Cielo 1 |
 | 10 | 遭遇パート2 | Encuentro - Parte 2 |
-| 11 | 幻想戦線 |
-| 12 | 天界パート2 |
-| 13 | 宿命の戦いパート１ |
-| 14 | 帰還 |
-| 15 | 暴動 |
-| 16 | 百時寺 |
-| 17 | 宿命の戦いパート2 |
-| 18 | 聖戦 |
-| 19 | 光の戦士 |
+| 11 | 幻想戦線 | Frente de batalla en un mundo fantasmal |
+| 12 | 天界パート2 | Cielo 2 |
+| 13 | 宿命の戦いパート１ | Batalla fatal - Parte 2 |
+| 14 | 帰還 | Regreso |
+| 15 | 暴動 | Disturbios |
+| 16 | 百時寺 | Templo Hyakuji |
+| 17 | 宿命の戦いパート2 | Batalla fatal - Parte 2 |
+| 18 | 聖戦 | Guerra santa  |
+| 19 | 光の戦士 | El guerrero de la luz |
 
 ## Fuentes
 - [白と黒の伝説 百鬼編 オリジナル・サウンドトラックス – Project EGG](https://www.amusement-center.com/project/egg/music/?product_id=5354)
