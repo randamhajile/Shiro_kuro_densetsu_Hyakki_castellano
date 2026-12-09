@@ -12,7 +12,7 @@ Ahora bien, si hablamos del juego que nos ocupa ahora, *Shiro to kuro no densets
 Afortunadamente, en 1991 salió a la venta una recopilación de los tres juegos en formato disquete con el título *Shiro to kuro no densetsu: Sōshū hen* y editada por la empresa Selon. Pero eso sí, en este caso ya no funciona en MSX, sino que se necesita un MSX2 como mínimo. Y, si el juego en la versión de cinta daba instrucciones de cuándo usar la música, en el caso del juego en disquete no es así. Por tanto, en la guía que incluyo iré indicando en cada momento qué pista de música hay que usar. La banda sonora es sencilla de encontrar buscando un poco por Internet, solo tenéis que ponerla en vuestro reproductor favorito y poner la pista correspondiente cuando toque.
 
 ## Datos de la edición recopilatoria:
-| | |
+
 |---|---|
 | Título original | 白と黒の伝説総集編, «Shiro to kuro no densetsu: Sōshū hen» |
 | Tipo | Juego en disco, edición recopilatoria («sōshū hen» = edición recopilatoria) |
