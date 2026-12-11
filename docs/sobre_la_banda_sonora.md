@@ -31,5 +31,7 @@ Playlist:
 | 18 | 聖戦 | Guerra santa  |
 | 19 | 光の戦士 | El guerrero de la luz |
 
+Esta *playlist* no incluye los remixes que se hicieron posteriormente, solamente los temas de la banda sonora original.
+
 ## Fuentes
 - [白と黒の伝説 百鬼編 オリジナル・サウンドトラックス – Project EGG](https://www.amusement-center.com/project/egg/music/?product_id=5354)
