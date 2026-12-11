@@ -56,7 +56,7 @@ El resultado debe ser este:
 
 ## Pruebas
 
-Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 (emulador openMSX), aplicando la solución que se encuentra en ['docs/solucion.pdf'](docs/solucion.pdf).
+Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 (emulador openMSX), aplicando la solución que se encuentra en el fichero de [solución](docs/solucion.pdf).
 
 ## Créditos
 
