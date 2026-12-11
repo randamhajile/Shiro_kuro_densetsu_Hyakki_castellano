@@ -7,7 +7,7 @@ Lanzado en 1985 para MSX, *Shiro to Kuro no Densetsu: Hyakki-hen* es un título 
 La música en sí misma es notablemente densa, lo que da fe del esfuerzo dedicado a garantizar que se escuchara. La banda sonora, que supuso el debut del dúo formado por Haruhiko Souno y Masaharu Takeda, emplea técnicas minimalistas para lograr una gran profundidad sonora. En el contexto de la música de videojuegos de la época, se trataba de una obra excepcionalmente distintiva y vanguardista. Hoy en día, ahora que los paisajes sonoros abstractos de los videojuegos han ganado cierta aceptación entre el gran público, este es un título que merece la pena volver a descubrir.
 
 
-Tracklist:
+Playlist:
 
 | Pista | Título original japonés | Título traducido |
 |---|---|---|
