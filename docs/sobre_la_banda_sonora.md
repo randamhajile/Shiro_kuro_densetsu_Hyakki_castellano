@@ -1,6 +1,6 @@
 ## Algunos detalles sobre la banda sonora del juego
 
-Como ya se indica en el README, el juego salió a la venta con una cinta de cassete con la banda sonora. En la web Project EGG es posible adquirirla, y esta es la traducción de la información que se puede encontrar:
+Como ya se indica en el README, el juego salió a la venta con una cinta de casste con la banda sonora. En la web Project EGG es posible adquirirla, y esta es la traducción de la información que se puede encontrar:
 
 Lanzado en 1985 para MSX, *Shiro to Kuro no Densetsu: Hyakki-hen* es un título emblemático que consolidó el estilo característico de Studio WING en los juegos de aventuras con temática ocultista y psíquica. También llamó la atención por su enfoque poco convencional: el juego venía acompañado de un casete de música, pensado para reproducirse en sincronía con el desarrollo del juego.
 
