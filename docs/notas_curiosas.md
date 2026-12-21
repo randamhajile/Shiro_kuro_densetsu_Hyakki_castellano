@@ -11,4 +11,4 @@ Cuando se editó el juego en versión de disquete, se hicieron bastantes cambios
 | | |
 |---|---|
 | ![Pantalla de ejemplo con ON AIR](https://github.com/randamhajile/Shiro_kuro_densetsu_Hyakki_castellano/blob/main/capturas/onair.png) | ![Pantalla de ejemplo con STOP](https://github.com/randamhajile/Shiro_kuro_densetsu_Hyakki_castellano/blob/main/capturas/stop.png) |
-| Pantalla de ejemplo con ON AIR | Pantalla de ejemplo con STOP |
+| Pantalla de ejemplo con ON AIR (versión original en cinta) | Pantalla de ejemplo con STOP (versión original en cinta) |
