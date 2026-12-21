@@ -10,5 +10,5 @@ Cuando se editó el juego en versión de disquete, se hicieron bastantes cambios
 
 | | |
 |---|---|
-| ![Pantalla de ejemplo con ON AIR](capturas/onair.png) | ![Pantalla de ejemplo con STOP](capturas/stop.png) |
+| ![Pantalla de ejemplo con ON AIR](main/capturas/onair.png) | ![Pantalla de ejemplo con STOP](main/capturas/stop.png) |
 | Pantalla de ejemplo con ON AIR | Pantalla de ejemplo con STOP |
