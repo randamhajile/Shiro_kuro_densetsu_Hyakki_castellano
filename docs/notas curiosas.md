@@ -7,3 +7,8 @@ El nombre del tempo Hyakuji (100 horas) es un juego de palabras basado en *hyakk
 
 ## Cambios respecto a la versión original en cinta de casete
 Cuando se editó el juego en versión de disquete, se hicieron bastantes cambios en el código. En este caso, se omitieron todos los mensajes de aviso de cuando había que poner la banda sonora en marcha. Es más, había un mensaje persistente en la parte derecha con el rótulo ON AIR (cuando debía estar sonando la música) y con el rótulo STOP (cuando no debía sonar). 
+
+| | |
+|---|---|
+| ![Pantalla de ejemplo con ON AIR](capturas/onair.png) | ![Pantalla de ejemplo con STOP](capturas/stop.png) |
+| Pantalla de ejemplo con ON AIR | Pantalla de ejemplo con STOP |
