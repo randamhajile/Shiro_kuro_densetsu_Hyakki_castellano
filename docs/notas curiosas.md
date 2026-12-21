@@ -4,3 +4,6 @@ El nombre “Hyakki” (100 demonios) es una referencia a una leyenda popular en
 
 ## Hyakuji
 El nombre del tempo Hyakuji (100 horas) es un juego de palabras basado en *hyakki* (100 demonios), ya que ambas palabras empiezas por “Hyaku” y ambas acaban en “i”. Dicho templo es ficticio.
+
+## Cambios respecto a la versión original en cinta de casete
+Cuando se editó el juego en versión de disquete, se hicieron bastantes cambios en el código. En este caso, se omitieron todos los mensajes de aviso de cuando había que poner la banda sonora en marcha.
